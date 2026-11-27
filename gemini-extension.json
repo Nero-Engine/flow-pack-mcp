@@ -1,7 +1,7 @@
 {
   "name": "flow-pack",
-  "version": "1.1.0",
-  "description": "Pipe sizing, heat loss, gas record checks and emergency triage for UK plumbers' AI assistants",
+  "version": "1.2.0",
+  "description": "Live heat pump planning checks and flood warnings, pipe and heat sizing, gas records for plumbers",
   "mcpServers": {
     "flow-pack": {
       "httpUrl": "https://flow-pack.nerolabs.workers.dev/mcp",
