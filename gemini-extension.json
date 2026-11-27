@@ -1,0 +1,12 @@
+{
+  "name": "flow-pack",
+  "version": "1.1.0",
+  "description": "Pipe sizing, heat loss, gas record checks and emergency triage for UK plumbers' AI assistants",
+  "mcpServers": {
+    "flow-pack": {
+      "httpUrl": "https://flow-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
