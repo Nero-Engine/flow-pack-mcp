@@ -1,5 +1,7 @@
 # Flow Pack
 
+[![Flow Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/flow-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/flow-pack)
+
 Free tools a UK plumber's or heating engineer's AI assistant uses on the job: water and gas pipe sizing, room by room heat loss with boiler, heat pump and radiator sizes, notifiable work rules, gas safety record checks and emergency triage.
 
 **Endpoint:** `https://flow-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
