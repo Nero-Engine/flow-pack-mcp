@@ -1,7 +1,7 @@
 {
   "name": "flow-pack",
-  "version": "1.2.0",
-  "description": "Live heat pump planning checks and flood warnings, pipe and heat sizing, gas records for plumbers",
+  "version": "1.3.0",
+  "description": "Live heat pump planning checks, flood warnings, pipe and heat sizing and a compliance calendar",
   "mcpServers": {
     "flow-pack": {
       "httpUrl": "https://flow-pack.nerolabs.workers.dev/mcp",
